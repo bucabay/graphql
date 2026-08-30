@@ -8466,6 +8466,18 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"@redwoodjs/mailer-handler-mailkite@workspace:packages/mailer/handlers/mailkite":
+  version: 0.0.0-use.local
+  resolution: "@redwoodjs/mailer-handler-mailkite@workspace:packages/mailer/handlers/mailkite"
+  dependencies:
+    "@redwoodjs/framework-tools": "workspace:*"
+    "@redwoodjs/mailer-core": "workspace:*"
+    tsx: "npm:4.19.2"
+    typescript: "npm:5.6.2"
+    vitest: "npm:2.1.9"
+  languageName: unknown
+  linkType: soft
+
 "@redwoodjs/mailer-handler-nodemailer@workspace:*, @redwoodjs/mailer-handler-nodemailer@workspace:packages/mailer/handlers/nodemailer":
   version: 0.0.0-use.local
   resolution: "@redwoodjs/mailer-handler-nodemailer@workspace:packages/mailer/handlers/nodemailer"

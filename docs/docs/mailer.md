@@ -48,6 +48,7 @@ Mailer currently offers the following handlers:
 - [@redwoodjs/mailer-handler-nodemailer](https://github.com/redwoodjs/redwood/tree/main/packages/mailer/handlers/nodemailer), which uses [Nodemailer](https://nodemailer.com/).
 - [@redwoodjs/mailer-handler-studio](https://github.com/redwoodjs/redwood/tree/main/packages/mailer/handlers/studio), which sends emails to the RedwoodJS Studio using nodemailer internally.
 - [@redwoodjs/mailer-handler-resend](https://github.com/redwoodjs/redwood/tree/main/packages/mailer/handlers/resend), which uses [Resend](https://resend.com/).
+- [@redwoodjs/mailer-handler-mailkite](https://github.com/redwoodjs/redwood/tree/main/packages/mailer/handlers/mailkite), which uses [MailKite](https://mailkite.dev).
 
 You can find community-maintained handlers by searching across npm, our forums, and other community spaces.
 
